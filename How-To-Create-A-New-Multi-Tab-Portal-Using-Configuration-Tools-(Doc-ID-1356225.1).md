@@ -1,8 +1,3 @@
-Welcome to the CC-B wiki!
-
-How To Create A New Multi-Tab Portal Using Configuration Tools (Doc ID 1356225.1) 
-
-
 Applies to: 
  Oracle Utilities Mobile Workforce Management - Version: 2.0.1.4 and later   [Release: 2.0 and later ]
 Oracle Utilities Framework - Version: 2.2.0 to 4.1.0   [Release: 2.2 to 4.1]
