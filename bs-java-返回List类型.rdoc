@@ -1,0 +1,33 @@
+XML  dataArea(DownloadFileList)
+<schema>
+  <pageHeader type="group">
+      <xTaUserId suppress="true" mapField="X_TAUSER_ID" required="ture" default="%CurrentUser"/>
+  </pageHeader>
+  <pageBody type="group">
+     <DownloadFileList type="list" mapList="DownloadFileList">
+        <xFileOutId dataType=number mapField="X_FILE_OUT_ID">
+     </DownloadFileList>
+  </pageBody>
+</schema>
+
+XML
+
+<schema>
+  <includeDA name="DownloadFileList"/>
+  <xTaRc mapField="X_TA_RC">
+</schema>
+
+java
+
+/**
+*@QueryPage(program=DUMMY,service=DUMMY,
+         body=@DataElement(contents={@ListField name=DownloadFileList) --CCB中Filed不需要建
+         ，@DataField(name=X_FILE_OUT_ID)}),
+        actions={"read"},
+        header = {@DataField(name=X_TA_USER_ID)},
+        headerFields={@DataField(name=X_TA_USER_ID)},
+        lists={@List(name=DownloadFileList, size=10000,
+                 body=@DataElement(contents={@DataField(name=X_FILE_OUT_ID)}))},
+        modules={"foundation"}
+public CmGetDownloadFileList extends CmGetDownloadFileList_Gen{
+}
