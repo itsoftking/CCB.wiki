@@ -1,0 +1,10 @@
+/**
+*@AlgorithmComponent()
+*
+*/
+public class DemandIfile_Impl extends DemandIfile_Gen implements BusinessObjectEnterStatusAlgorithmSpot{
+
+@Override
+ public void invoke(){
+}
+}
