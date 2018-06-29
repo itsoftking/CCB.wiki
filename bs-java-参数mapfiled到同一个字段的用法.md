@@ -1,5 +1,5 @@
 xml
-<schema>
+--开始<schema>
   <pageHeader type="group">
     <xType mapField="xType" dataType="string"> ---这个xType不需要在Field定义里要用
     <xCd mapField="xCd" dataType="string">
@@ -7,7 +7,7 @@ xml
   <pageBody type="group">
     <status mapField="STATUS" />        ---这个STATUS必须在Field定义里要用
   </pageBody>
-</schema>
+--结束</schema>
 
 java
 /**
