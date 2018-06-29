@@ -1,5 +1,6 @@
 xml
---开始<schema>
+------------------------------------------------------------------------------------
+<schema>
   <pageHeader type="group">
     <xType mapField="xType" dataType="string"> ---这个xType不需要在Field定义里要用
     <xCd mapField="xCd" dataType="string">
@@ -7,9 +8,10 @@ xml
   <pageBody type="group">
     <status mapField="STATUS" />        ---这个STATUS必须在Field定义里要用
   </pageBody>
---结束</schema>
-
+</schema>
+--------------------------------------------------------------------------------------
 java
+-------------------------------------------------------------------------------------
 /**
 *@pageMaintenance (secured=false,service=DUMMY,
 *body=@DataElement(contents={@DataField(name=STATUS)}),
