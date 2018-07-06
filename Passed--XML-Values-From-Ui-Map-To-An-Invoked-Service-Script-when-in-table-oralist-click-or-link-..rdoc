@@ -1,0 +1,58 @@
+This is a documentation issue in the example given in the tips for invokeBO.
+The reason that the checkbox is not passing the value is because it is a child of an html element that specifies an oraList.
+When this construct is used, all path references specified as children of the oraList element will use the group specified in the oraList as a context path.
+
+So the documentation issue follows using this example:
+
+<table oraList="all">
+  <tr>
+   <td>User Id:</td>
+   <td>
+    <input oraField= "userId"/>
+    <input type="button" value="Find"
+onClick="oraInvokeBO('User','xmlGroup','read');"/>
+   </td>
+  </tr>
+  <tr>
+   <td/>
+   <td>Result</td>
+  </tr>
+  <tr>
+   <td/>
+   <td>
+    <span oraField="firstName"></span> 
+    <span oraField="lastName"></span>
+   </td>
+  </tr>
+ </table>
+</body>
+<xml>
+ <root>
+  <xmlGroup>
+   <userId>SPLNXU</userId>
+   <firstName></firstName>
+   <lastName></lastName>
+  </xmlGroup>
+ </root>
+</xml>
+
+
+Solution
+ The instance document should have contained a group named 'all'. Ie.
+
+
+<xml>
+ <root>
+  <all>
+   <xmlGroup>
+    <userId>SPLNXU</userId>
+    <firstName></firstName>
+    <lastName></lastName>
+   </xmlGroup>
+  </all>
+ </root>
+</xml>
+
+
+To be noted the oraList element will use the list element specified in the oraList as a context path.
+The outer group can be passed by going up to its parent group using ".." in the path. 
