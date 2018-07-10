@@ -1,0 +1,2 @@
+画面里调用Bs-java时，
+ss里move null到元素里到Java-bs时的值是空字符串不是Null。
