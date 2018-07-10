@@ -1,0 +1,5 @@
+在Person或者premise的字段里的Life support是对于那些靠着设备呼吸或维持生命的人或地方（如医院等），催缴费用但不能回收需要
+在断电等措施时加以考虑。
+
+Life Support / Sensitive Load indicates if the person has life support or sensitive load equipment.  Valid values are: LS/SL (i.e., the person has life support / sensitive load equipment), None.  If the customer has LS/SL equipment, make a note of the type of equipment in the field provided.  
+A premise can also have life support / sensitive load information.  If the equipment is physically linked to the premise (e.g., a hospital has life support equipment), you should NOT specify the life support information on the person.  Rather, transfer to Premise - Misc and specify life support information on the premise.
