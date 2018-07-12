@@ -56,3 +56,4 @@ Solution
 
 To be noted the oraList element will use the list element specified in the oraList as a context path.
 The outer group can be passed by going up to its parent group using ".." in the path. 
+"../notename" etc.
