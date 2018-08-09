@@ -1,0 +1,1 @@
+exec_cmd="${SPLBASE}/bin/submitjob.sh -b ${batch_cd} -d ${batch_business_date} -u ${batch_user} -c ${batch_thread_count}  -x ${custom_option} -g 'YYYY' -Q -l ${language_option}
