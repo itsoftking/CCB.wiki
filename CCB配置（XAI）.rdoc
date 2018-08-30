@@ -1,5 +1,5 @@
---共通
---外系统
+= --共通
+= --外系统
 delete from CI_NT_XID where NT_XID_CD='CI_MDM';
 delete from CI_NT_XID_L where NT_XID_CD='CI_MDM';
 insert all 
@@ -10,13 +10,13 @@ into CI_NT_XID_L(LANGUAGE_CD,NT_XID_CD,DESCR50,VERSION)
 values('eng','CI_MDM','Orale Utilities Meter Data Management','1')
 select * from dual;
 
---XAI JNDI Server
+= --XAI JNDI Server
 delete from CI_XAI_JNDI_SVR where XAI_JNDI_SVR_ID='CI_MDM_JNDI';
 insert into CI_XAI_JNDI_SVR(XAI_JNDI_SVR_ID,INIT_CTXT_FACTORY,PROVIDER_URL,VERSION)
 values('CI_MDM_JNDI','weblogic.jndi.WLInitialContexFactory',:t3_soa_address,'4');
 
---Person
---XAI Sender
+= --Person
+= --XAI Sender
 delete from CI_XAI_SENDER where XAI_SENDER_ID='CI_MDM_PSYN';
 delete from CI_XAI_SENDER_L where XAI_SENDER_ID='CI_MDM_PSYN';
 delete from CI_XAI_SENDER_CTX where XAI_SENDER_ID='CI_MDM_PSYN';
