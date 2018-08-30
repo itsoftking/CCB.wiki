@@ -1,0 +1,13 @@
+--共通
+--外系统
+delete from CI_NT_XID where NT_XID_CD='CI_MDM';
+delete from CI_NT_XID_L where NT_XID_CD='CI_MDM';
+insert all 
+into CI_NT_XID(NT_XID_CD,COMP_XID,WF_PP_CD,VERSION,NT_DWN_PROF_CD,TMPL_XID_CD,TMPL_EXT_SYS_FLG) VALUES ('CI_MDM','CI_CCB','4','','','')
+into CI_NT_XID_L(LANGUAGE_CD,NT_XID_CD,DESCR50,VERSION)
+values('JPN','CI_MDM','Orale Utilities Meter Data Management','1')
+into CI_NT_XID_L(LANGUAGE_CD,NT_XID_CD,DESCR50,VERSION)
+values('eng','CI_MDM','Orale Utilities Meter Data Management','1')
+select * from dual;
+
+--XAI JNDI Server
