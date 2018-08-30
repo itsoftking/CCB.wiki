@@ -45,3 +45,10 @@ into CI_XAI_JMS_Q_L(XAI_JMS_QUEUE_ID,LANGUAGE_CD,DESCR,VERSION)
 values('CI_MDM2PSyn','JPN','Person Sync Request','1')
 into CI_XAI_JMS_Q_L(XAI_JMS_QUEUE_ID,LANGUAGE_CD,DESCR,VERSION)
 values('CI_MDM2PSyn','ENG','Person Sync Request','1')
+select * from dual;
+
+===--Outbound Message Type
+delete from F1_OUTMSG_TYPE where OUTMSG_TYPE_CD='CI_MDM2PSYN';
+delete from F1_OUTMSG_TYPE_L where OUTMSG_TYPE_CD='CI_MDM2PSYN';
+delete from F1_EXTSYS_OUTMSG_PROF where OUTMSG_TYPE_CD='CI_MDM2PSYN';
+
