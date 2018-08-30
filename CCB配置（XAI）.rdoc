@@ -1,5 +1,5 @@
-= --共通
-= --外系统
+=== --共通
+=== --外系统
 delete from CI_NT_XID where NT_XID_CD='CI_MDM';
 delete from CI_NT_XID_L where NT_XID_CD='CI_MDM';
 insert all 
@@ -10,13 +10,13 @@ into CI_NT_XID_L(LANGUAGE_CD,NT_XID_CD,DESCR50,VERSION)
 values('eng','CI_MDM','Orale Utilities Meter Data Management','1')
 select * from dual;
 
-= --XAI JNDI Server
+=== --XAI JNDI Server
 delete from CI_XAI_JNDI_SVR where XAI_JNDI_SVR_ID='CI_MDM_JNDI';
 insert into CI_XAI_JNDI_SVR(XAI_JNDI_SVR_ID,INIT_CTXT_FACTORY,PROVIDER_URL,VERSION)
 values('CI_MDM_JNDI','weblogic.jndi.WLInitialContexFactory',:t3_soa_address,'4');
 
-= --Person
-= --XAI Sender
+=== --Person
+=== --XAI Sender
 delete from CI_XAI_SENDER where XAI_SENDER_ID='CI_MDM_PSYN';
 delete from CI_XAI_SENDER_L where XAI_SENDER_ID='CI_MDM_PSYN';
 delete from CI_XAI_SENDER_CTX where XAI_SENDER_ID='CI_MDM_PSYN';
@@ -33,3 +33,15 @@ into CI_XAI_SNDR_CTX(XAI_SENDER_ID,SENDER_CTXT_FLG,VERSION,F1_CTXT_VAL_LONG)
 values('CI_MDM2PSYN','JMSU','1','weblogic')
 into CI_XAI_SNDR_CTX(XAI_SENDER_ID,SENDER_CTXT_FLG,VERSION,F1_CTXT_VAL_LONG)
 values('CI_MDM2PSYN','JMSP','3','ENCKS(Jua7mMZpcUrfzNiVGZiffdfsdkfdsfeawe=)')
+select * from dual;
+
+=== --XAI JMS Queue
+delete from CI_XAI_JMS_Q where XAI_JMS_QUEUE_ID='CI_MDM2PSyn';
+delete from CI_XAI_JMS_Q_L where XAI_JMS_QUEUE_ID='CI_MDM2PSyn';
+insert all
+into  CI_XAI_JMS_Q (XAI_JMS_QUEUE_ID,XAI_JNDI_SVR_ID,QUEUE_NAME,TARGET_CLIENT_FLG,VERSION)
+values('CI_MDM2PSyn','CI_MDM_JNDI','jms/OUCCB2PersonSynRequest','JMS','2')
+into CI_XAI_JMS_Q_L(XAI_JMS_QUEUE_ID,LANGUAGE_CD,DESCR,VERSION)
+values('CI_MDM2PSyn','JPN','Person Sync Request','1')
+into CI_XAI_JMS_Q_L(XAI_JMS_QUEUE_ID,LANGUAGE_CD,DESCR,VERSION)
+values('CI_MDM2PSyn','ENG','Person Sync Request','1')
