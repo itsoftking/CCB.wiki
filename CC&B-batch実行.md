@@ -1,0 +1,1 @@
+cc&b安装路径/bin/sumitjob.sh -b CSE125 -d 2019-05-02 -u SYSUSER -c 1
