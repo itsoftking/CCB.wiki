@@ -1,7 +1,5 @@
 java
 
-
-(({
 import com.splwg.base.support.context.Session;
 import com.splwg.base.support.context.SessionHolder;
 /**
@@ -14,4 +12,3 @@ PreparedStatement stm = session.createPreparedStatement（SQL）；
 SQLResultRow row = stm.firstRow();
 ------略--------
 }
-}))
